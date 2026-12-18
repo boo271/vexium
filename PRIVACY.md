@@ -60,10 +60,8 @@ tap "Check now". Automatic checks are on by default and can be turned off in
 Settings; even when they are off, Vexium still checks quietly for critical
 fixes, which may be required before the app can continue. Normal releases are
 only offered while automatic checks are on or when you check manually. The
-default release feed points at Vexium's public GitHub releases; an optional
-custom feed URL and read-only access token (for a private or different GitHub
-repository) can be set in Settings and are stored only on this device. The
-token is only sent to GitHub over HTTPS for update checks and downloads. When
+default release feed points at Vexium's public GitHub releases. Updates use
+that public feed, and no access token is asked for or stored. When
 a newer release is found, Vexium downloads the APK, checks that it is signed
 with the same key as the installed app, and hands it to Android's installer.
 The install always needs your confirmation.
