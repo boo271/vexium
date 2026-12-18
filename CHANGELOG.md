@@ -49,12 +49,11 @@ dates.
   is prefetched earlier, more preview slots and a larger decoded-image cache,
   sampled bitmap decoding straight from disk, and item detail opens with the
   preview and title it already knows while the full lookup runs.
-- In-app updates: the default update feed points at the public Vexium release
-  repo, so update checks work out of the box with no token. A different feed
-  URL and an optional read-only token (for a private GitHub repository) can be
-  set in Settings. The app downloads the APK, verifies that it has the same
-  package name and signing key as the installed app, then opens the system
-  installer. No token or account credential is built into the APK.
+- In-app updates: the built-in feed points at the public Vexium release repo,
+  so update checks work out of the box with no setup and no token. The app
+  downloads the APK, verifies that it has the same package name and signing key
+  as the installed app, then opens the system installer. No token or account
+  credential is built into the APK or asked for in Settings.
 - Automatic update checks are on by default and can be turned off in Settings.
   Releases whose notes include `[force-update]` are shown as a required update
   that cannot be postponed, and are still offered when automatic checks are
@@ -68,8 +67,8 @@ dates.
   while bytes were still arriving, or pause a freshly resumed run. Only the
   newest attempt can now update progress or pause the task.
 - The built-in update feed points at the public Vexium release repository, so
-  update checks work without any setup. A different feed and an optional
-  read-only token can still be set in Settings.
+  update checks work without any setup. Advanced feed and token controls are
+  kept out of the public Settings screen.
 
 ### Browse and discovery
 
@@ -141,9 +140,8 @@ dates.
 ### Known limitations in 0.2.0
 
 - Only Garry's Mod (appId 4000) is supported.
-- In-app update checks use the built-in public release feed; a custom feed URL
-  (and, for a private GitHub repo, a read-only access token) can be set in
-  Settings, or the build can use `-Pmodshelf.updateApi=<url>`.
+- In-app update checks use the built-in public release feed. Other feeds are
+  only possible by building with `-Pmodshelf.updateApi=<url>`.
 - The release build type has no signing configuration in the project; a
   signed APK must be produced with a local keystore before distribution.
 - Compatibility results are static estimates from the addon file index and
