@@ -1,0 +1,36 @@
+Vexium
+Copyright 2026 boo271. Proprietary software; see LICENSE.
+
+Third-party components
+----------------------
+
+AndroidX and Jetpack Compose (including Compose UI, Foundation, Material 3
+and DocumentFile)
+  Copyright The Android Open Source Project
+  Licensed under the Apache License, Version 2.0.
+
+Kotlin standard library, kotlinx.coroutines and kotlinx.coroutines-android
+  Copyright JetBrains s.r.o. and contributors
+  Licensed under the Apache License, Version 2.0.
+
+XZ for Java (org.tukaani:xz)
+  Public domain. Used to unpack LZMA-compressed addon containers.
+
+Zstandard decompressor (vendored pure-Java port)
+  Files: app/src/main/java/com/boo271/modshelf/steam/zstd/ (13 source files)
+  Derived from the Zstandard reference implementation and zstd-jni.
+  Copyright Meta Platforms, Inc. and contributors; Apache License, Version 2.0.
+  Used to unpack Zstandard-compressed Workshop depot chunks.
+
+The Apache License, Version 2.0 text is bundled at
+app/src/main/assets/licenses/Apache-2.0.txt for these third-party components
+only. It does not apply to Vexium itself.
+
+Trademarks and disclaimer
+-------------------------
+
+Steam is a trademark of Valve Corporation. Garry's Mod is made by Facepunch
+Studios. Vexium is not affiliated with, endorsed by, or sponsored by Valve
+Corporation or Facepunch Studios. Vexium does not include or redistribute
+any Valve or Facepunch code or game content; it accesses publicly available
+Steam Workshop data over the network at the user's request.
