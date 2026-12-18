@@ -1,11 +1,9 @@
 # Vexium
 
-I built Vexium because getting Garry's Mod Workshop addons onto a phone is more
-work than it should be. The Steam app won't give you the `.gma` files, so you
-end up copying links around and moving files into `garrysmod/addons` by hand.
+I built Vexium because some android ports got the workshop, like gdroid, to make it simple u can use this app to download them and install them directly into your game's folder, with MAYBE future support for other games, other than source (melon playground, etc....)
 
-Vexium puts that in one place: find an addon, hit download, and the file lands
-in your game folder.
+Vexium simply puts that in one place: find an addon, hit download, and the file lands
+in your game folder; simple as that !
 
 ## What it does
 
@@ -30,8 +28,8 @@ unknown sources when asked, and install it.
 ## First launch
 
 Vexium asks for your game folder. That's the folder holding your Garry's Mod
-files, usually `gdroidd` on internal storage. If you skip it, you can pick it
-later in Settings.
+files, if you skip it, you can pick it
+later in settings.//
 
 ## A few notes
 
@@ -50,5 +48,7 @@ servers, and to GitHub for update checks. More in [PRIVACY.md](PRIVACY.md).
 Proprietary. See [LICENSE](LICENSE). Third-party notices are in
 [NOTICE](NOTICE).
 
+
+uhh not sure what else
 Not affiliated with Valve or Facepunch. Steam is a trademark of Valve
 Corporation; Garry's Mod is made by Facepunch Studios.
