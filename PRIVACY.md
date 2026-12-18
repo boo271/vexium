@@ -26,7 +26,7 @@ Vexium only makes network requests you trigger or enable:
 | `api.steampowered.com` | Public Workshop item and collection metadata | When you open an item/collection, check the library for updates, or queue a download |
 | Steam content servers (Valve CM servers, raw TCP; Steam content CDN over HTTPS) | Anonymous session used to fetch depot manifests and download Workshop addon content | When you download an addon |
 | `images.steamusercontent.com` (Steam image CDN) | Preview images shown in Browse, detail and library | When previews are displayed |
-| `api.github.com` / GitHub release hosts | Check for a newer Vexium release and download its APK | Once a day in the background (for updates and critical fixes), or when you tap "Check now". Nothing is requested if no update feed is set. |
+| `api.github.com` / GitHub release hosts | Check for a newer Vexium release and download its APK | Once a day in the background (for updates and critical fixes), or when you tap "Check now". |
 
 All HTTP traffic uses HTTPS and is restricted to an allow-list of hosts; the
 app refuses cleartext HTTP and re-checks every redirect. The anonymous Steam
@@ -60,10 +60,11 @@ tap "Check now". Automatic checks are on by default and can be turned off in
 Settings; even when they are off, Vexium still checks quietly for critical
 fixes, which may be required before the app can continue. Normal releases are
 only offered while automatic checks are on or when you check manually. The
-release feed URL and an optional read-only access token (for a private GitHub
-repository) are entered in Settings and stored only on this device; the token
-is only sent to GitHub over HTTPS for update checks and downloads. When a
-newer release is found, Vexium downloads the APK, checks that it is signed
+default release feed points at Vexium's public GitHub releases; an optional
+custom feed URL and read-only access token (for a private or different GitHub
+repository) can be set in Settings and are stored only on this device. The
+token is only sent to GitHub over HTTPS for update checks and downloads. When
+a newer release is found, Vexium downloads the APK, checks that it is signed
 with the same key as the installed app, and hands it to Android's installer.
 The install always needs your confirmation.
 
